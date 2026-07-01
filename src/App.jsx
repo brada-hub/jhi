@@ -242,17 +242,17 @@ export default function App() {
               </div>
             ) : (
               bankCards.map(card => (
-                <div
-                  key={card.id}
-                  draggable
-                  onDragStart={(e) => handleDragStart(e, card.id, 'bank')}
-                  onDragEnd={handleDragEnd}
-                  className={`draggable-card type-${card.type} ${dragState.cardId === card.id ? 'dragging' : ''}`}
-                >
-                  <div className="card-header-meta">
-                    <span>{card.type === 'causas' ? 'CAUSA' : card.type === 'problema' ? 'PROBLEMA' : 'EFECTO'}</span>
-                    <span>≡</span>
-                  </div>
+                  <div
+                    key={card.id}
+                    draggable
+                    onDragStart={(e) => handleDragStart(e, card.id, 'bank')}
+                    onDragEnd={handleDragEnd}
+                    className={`draggable-card ${dragState.cardId === card.id ? 'dragging' : ''}`}
+                  >
+                    <div className="card-header-meta">
+                      <span>FICHA DE ANÁLISIS</span>
+                      <span>≡</span>
+                    </div>
                   <p className="card-text">{card.text}</p>
                   <p style={{ fontSize: '0.75rem', color: 'var(--text-secondary)', marginTop: '0.5rem', lineHeight: '1.3' }}>{card.details}</p>
                 </div>
