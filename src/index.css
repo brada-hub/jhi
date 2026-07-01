@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+  --font-sans: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  --bg-dark: #0a0b10;
+  --bg-card: #121420;
+  --bg-card-hover: #1b1e32;
+  --border-color: #232742;
+  --text-primary: #f3f4f6;
+  --text-secondary: #9ca3af;
+  
+  /* Vibras / Colores de validación y de secciones */
+  --color-efectos: #10b981; /* Esmeralda */
+  --color-efectos-glow: rgba(16, 185, 129, 0.4);
+  --color-problema: #f59e0b; /* Ámbar */
+  --color-problema-glow: rgba(245, 158, 11, 0.4);
+  --color-causas: #a3a3a3; /* Gris claro / Raíz */
+  --color-causas-glow: rgba(163, 163, 163, 0.4);
+  
+  --color-correct: #059669;
+  --color-correct-glow: rgba(5, 150, 105, 0.8);
+  --color-incorrect: #dc2626;
+  --color-incorrect-glow: rgba(220, 38, 38, 0.8);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  font-family: var(--font-sans);
+  background-color: var(--bg-dark);
+  color: var(--text-primary);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-dark);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-color);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #31375c;
+}
